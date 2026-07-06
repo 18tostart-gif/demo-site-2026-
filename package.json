@@ -1,0 +1,8 @@
+{
+  "name": "barathi-proposal",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx -y http-server -p 3015 -o /barathi-proposal.html"
+  }
+}
